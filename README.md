@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Naga Hanuma 👋
 
-<!--
-**nagahanuma/nagahanuma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer | Spring Boot | GenAI & RAG Applications
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- **Backend:** Java, Spring Boot, REST APIs, Microservices
+- **Messaging:** Apache Kafka
+- **AI/ML:** RAG, LLM Integration, TensorFlow (certified)
+- **Tools:** Git, Maven, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm working on
+- Building RAG applications integrated with Spring Boot
+- Exploring Spring AI and LangChain4j for GenAI backends
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/nagahanuma/)
