@@ -14,3 +14,4 @@ Java Backend Developer | Spring Boot | GenAI & RAG Applications
 
 ## 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/nagahanuma/)
+[portfolio](https://nagahanuma.github.io/portfolio/)
